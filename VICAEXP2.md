@@ -87,3 +87,4 @@ To perform Boolean operations (AND, OR, XOR, NOT, NAND) using LabVIEW.
 ##  Result
 
 Thus the Boolean operations (AND, OR, XOR, NOT, NAND) using LabVIEW were successfully performed and verified using truth tables.
+
