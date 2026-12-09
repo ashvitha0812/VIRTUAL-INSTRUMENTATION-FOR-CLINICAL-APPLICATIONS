@@ -51,18 +51,18 @@ the block diagram.
 9. While running the application select ‗db On (F)‟ in the view palette in the front
 panel. Select Hanning window using the control in the front panel.
 
-Final Block Diagram:
+## Final Block Diagram:
 <img width="1732" height="862" alt="image" src="https://github.com/user-attachments/assets/85b74d76-c442-458f-aa69-de3ec3f9e9c2" />
 10. Save the program (CTRL + S). From the Front panel tool bar menu select Operate →Run (or press CTRL + R) to execute the program. The output is as shown in the figure.
 
-Final Front Panel:
+## Final Front Panel:
 <img width="1702" height="1270" alt="image" src="https://github.com/user-attachments/assets/df8610d6-5a0e-4ddd-83a4-9d6db345b824" />
 
-
-
-Final Block Diagram:
+## Final Block Diagram:
 <img width="1698" height="938" alt="image" src="https://github.com/user-attachments/assets/a699db72-3440-4514-b7de-223a5b96199a" />
-Final Front Panel:
+
+## Final Front Panel:
 <img width="1850" height="756" alt="image" src="https://github.com/user-attachments/assets/36cb221f-01c1-431a-900c-d7bf3b4e8418" />
 
-Result: Thus the raw ECG signal (0-40Hz) was acquired and its FFT was obtained. Power line interference occurred at 50Hz.
+## Result: 
+Thus the raw ECG signal (0-40Hz) was acquired and its FFT was obtained. Power line interference occurred at 50Hz.
