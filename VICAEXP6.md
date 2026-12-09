@@ -43,3 +43,4 @@ To find the maximum and minimum values (and their indices) from an array using L
 
 Hence the maximum and minimum values of the array along with their indices were successfully displayed using LabVIEW.
 
+
