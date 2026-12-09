@@ -45,3 +45,4 @@ To find the sum of 'n' numbers using a FOR loop in LabVIEW.
 
 Thus the sum of 'n' natural numbers using FOR loop was successfully performed in LabVIEW.
 
+
